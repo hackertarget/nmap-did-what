@@ -5,7 +5,7 @@
 Full Tutorial is available here - [Nmap Dashboard using Grafana](https://hackertarget.com/nmap-dashboard-with-grafana/)
 
 ![Grafana Dashboard](https://hackertarget.com/images/nmap-grafana-dashboard.webp)
-
+<img width="1471" height="857" alt="ss" src="https://github.com/user-attachments/assets/d31776b1-9cb5-44b7-aaed-918a24461118" />
 ## Overview
 
 The project consists of two main components:
@@ -60,6 +60,17 @@ Once the container is up and running, access the Grafana dashboard through your 
 ```
 http://localhost:3000
 ```
+
+5. **Auto-Nmap Usage**
+
+Once the container is up and running, access the Grafana dashboard through your web browser:
+
+```
+cd data
+source nmap_auto.sh
+nmap {target}
+```
+
 
 Use the default Grafana credentials (admin/admin) unless changed in the configuration. The Nmap dashboard should be loaded with the data from your Nmap scans.
 
